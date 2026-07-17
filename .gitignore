@@ -1,0 +1,17 @@
+# Build folders
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+
+# User settings
+*.user
+*.suo
+
+# Database local
+*.mdf
+*.ldf
+
+# Logs
+*.log
